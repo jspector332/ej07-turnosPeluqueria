@@ -156,3 +156,4 @@ Z:\2026\Prog\TurnosPeluqueria-EJ06\obj\Debug\net8.0\refint\TurnosPeluqueria-EJ06
 Z:\2026\Prog\TurnosPeluqueria-EJ06\obj\Debug\net8.0\TurnosPeluqueria-EJ06.pdb
 Z:\2026\Prog\TurnosPeluqueria-EJ06\obj\Debug\net8.0\TurnosPeluqueria-EJ06.genruntimeconfig.cache
 Z:\2026\Prog\TurnosPeluqueria-EJ06\obj\Debug\net8.0\ref\TurnosPeluqueria-EJ06.dll
+Z:\2026\Prog\TurnosPeluqueria-EJ06\obj\Debug\net8.0\TurnosPeluqueria-EJ06.sourcelink.json

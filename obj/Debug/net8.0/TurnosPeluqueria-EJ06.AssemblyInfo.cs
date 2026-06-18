@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TurnosPeluqueria-EJ06")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1f1160dc4427146bffd05775b9ff16c16ab8e714")]
 [assembly: System.Reflection.AssemblyProductAttribute("TurnosPeluqueria-EJ06")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TurnosPeluqueria-EJ06")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

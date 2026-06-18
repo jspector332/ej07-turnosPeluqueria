@@ -19,4 +19,23 @@ html {
 
 body {
   margin-bottom: 60px;
+  background-color: azure;
+}
+
+main{
+  margin-left: 30%;
+}
+
+h1{
+  margin-left: 12%;
+}
+
+a:first-child{
+  text-decoration: none;
+  color: #000000;
+}
+
+button{
+  background-color: #FFFFFF;
+  border: 1px solid black;
 }
